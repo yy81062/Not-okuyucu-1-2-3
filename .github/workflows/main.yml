@@ -1,0 +1,57 @@
+Skip to content
+yy81062
+Gh
+Repository navigation
+Code
+Issues
+APK derle
+Create main.yml #1
+Triggered via push 1 minute ago
+@yy81062yy81062
+pushed
+ 9b3f994
+main
+Status
+Failure
+Total duration
+15s
+Artifacts
+–
+
+
+build summary
+❌ Proje zip dosyası bulunamadı
+Depo ana klasörüne en yeni proje zip dosyasını TEK DOSYA olarak yükleyin, sonra Actions > APK derle > Run workflow.
+
+total 1920
+drwxr-xr-x 7 runner runner    4096 Dec 10 09:07 .
+drwxr-xr-x 3 runner runner    4096 Dec 10 09:07 ..
+drwxr-xr-x 7 runner runner    4096 Dec 10 09:07 .git
+drwxr-xr-x 3 runner runner    4096 Dec 10 09:07 .github
+-rw-r--r-- 1 runner runner 1936511 Dec 10 09:07 NotOkuyucu_v4.3.1.zip
+drwxr-xr-x 3 runner runner    4096 Dec 10 09:07 _proje
+drwxr-xr-x 2 runner runner    4096 Dec 10 09:07 build-logs
+drwxr-xr-x 2 runner runner    4096 Dec 10 09:07 dist
+Job summary generated at run-time
+Annotations
+2 errors and 2 warnings
+build
+Process completed with exit code 1.
+build
+Proje zip dosyası (NotOkuyucu_v4.3.2.zip veya daha yenisi) depo ana klasöründe bulunamadı.
+build
+Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+build
+No files were found with the provided path: build-logs/. No artifacts will be uploaded.
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information
